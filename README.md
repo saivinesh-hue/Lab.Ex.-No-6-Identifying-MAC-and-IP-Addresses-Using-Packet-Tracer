@@ -11,7 +11,7 @@ ________________________________________
 ________________________________________
 # Network Topology Diagram
 
-<img width="1905" height="1077" alt="Screenshot 2026-12-10 154419" src="https://github.com/user-attachments/assets/bd23f91b-74a6-4353-95a6-532c963fcca1" />
+<img width="572" height="405" alt="Screenshot 2026-12-10 160712" src="https://github.com/user-attachments/assets/c760dd71-ad95-49c7-88d6-c69decde53c7" />
 
 # Description:
 •	The topology contains a local network (172.16.31.0/24) connected to a remote network (10.10.10.0/24) via a router.<br>
